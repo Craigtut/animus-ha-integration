@@ -1,0 +1,12 @@
+{
+  "domain": "animus",
+  "name": "Animus",
+  "codeowners": ["@animus-labs"],
+  "config_flow": true,
+  "dependencies": ["conversation", "stt", "tts", "assist_satellite"],
+  "documentation": "https://github.com/craigtut/animus-ha-integration",
+  "integration_type": "service",
+  "iot_class": "local_push",
+  "requirements": ["aiohttp>=3.9.0"],
+  "version": "0.1.0"
+}

@@ -1,0 +1,40 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to Animus",
+        "description": "Enter your Animus URL and the pairing code shown in Animus Settings > Channels > Home Assistant Voice.",
+        "data": {
+          "url": "Animus URL",
+          "pairing_code": "Pairing Code"
+        },
+        "data_description": {
+          "url": "The URL of your Animus instance (e.g., http://192.168.1.100:3000)",
+          "pairing_code": "The 6-character code displayed in Animus channel settings"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Cannot connect to Animus. Verify the URL and that Animus is running.",
+      "pairing_failed": "Pairing failed. Check the code and try again.",
+      "invalid_auth": "Invalid pairing code.",
+      "unknown": "An unexpected error occurred. Check the Home Assistant logs."
+    },
+    "abort": {
+      "already_configured": "This Animus instance is already configured."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Animus Options",
+        "data": {
+          "satellite_entity": "Satellite for announcements"
+        },
+        "data_description": {
+          "satellite_entity": "Which satellite device Animus should use for push announcements"
+        }
+      }
+    }
+  }
+}
